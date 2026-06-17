@@ -1,0 +1,129 @@
+.container,
+.heading2 {
+  display: flex;
+  align-items: flex-start;
+}
+.container {
+  width: var(--width-1088);
+  flex-direction: column;
+  padding: var(--padding-0) var(--padding-32);
+  box-sizing: border-box;
+  max-width: var(--max-w-1088);
+  z-index: 7;
+  flex-shrink: 0;
+  text-align: left;
+  font-size: var(--fs-48);
+  color: var(--color-gray-200);
+  font-family: var(--font-inter_f367f3);
+}
+.heading2 {
+  width: var(--width-544);
+  height: var(--height-96);
+  position: relative;
+  isolation: isolate;
+  max-width: 544px;
+  font-family: var(--font-esbuild_b38aaf);
+}
+.empoweringDevelopersThrough {
+  margin: 0 !important;
+  height: var(--height-144);
+  width: var(--width-544);
+  position: absolute;
+  top: -13px;
+  left: 0;
+  font-size: inherit;
+  letter-spacing: var(--ls--1_92);
+  line-height: var(--lh-48);
+  font-weight: 500;
+  font-family: inherit;
+  display: inline-block;
+  flex-shrink: 0;
+  z-index: 0;
+}
+.paragraph,
+.paragraphMargin {
+  display: flex;
+  align-items: flex-start;
+}
+.paragraphMargin {
+  flex-direction: column;
+  padding: var(--padding-10) var(--padding-0) var(--padding-0);
+  font-size: var(--fs-18);
+  color: var(--color-darkslategray);
+}
+.paragraph {
+  width: var(--width-688);
+  height: var(--height-49_5);
+  padding: var(--padding-0) var(--padding-0) var(--padding-0_5);
+  box-sizing: border-box;
+  max-width: 688px;
+}
+.ourOpenSourceSoftware {
+  margin-top: -1px;
+  height: var(--height-50);
+  width: var(--width-688);
+  position: relative;
+  letter-spacing: var(--ls--0_36);
+  line-height: var(--lh-24_8);
+  display: inline-block;
+  flex-shrink: 0;
+}
+.inlineContent {
+  align-self: stretch;
+  height: var(--height-32_5);
+  display: flex;
+  align-items: flex-start;
+  padding: var(--padding-12) var(--padding-0) var(--padding-2_5);
+  box-sizing: border-box;
+  font-size: var(--fs-15);
+  color: var(--color-peru);
+}
+.link {
+  display: flex;
+  align-items: center;
+}
+.exploreOpenSourceResources {
+  position: relative;
+  letter-spacing: var(--ls--0_3);
+  line-height: var(--lh-15);
+  font-weight: 600;
+}
+.iconMargin {
+  display: flex;
+  align-items: flex-start;
+  padding: var(--padding-0) var(--padding-0) var(--padding-0) var(--padding-4);
+}
+.div,
+.icon {
+  position: relative;
+}
+.icon {
+  height: var(--height-18);
+  width: 100%;
+}
+.div {
+  display: none;
+}
+@media screen and (max-width: 1400px) {
+  .container {
+    max-width: 100%;
+  }
+}
+@media screen and (max-width: 925px) {
+  .heading2 {
+    max-width: 100%;
+  }
+  .empoweringDevelopersThrough {
+    font-size: var(--fs-38);
+    line-height: var(--lh-38);
+  }
+  .paragraph {
+    max-width: 100%;
+  }
+}
+@media screen and (max-width: 450px) {
+  .empoweringDevelopersThrough {
+    font-size: var(--fs-29);
+    line-height: var(--lh-29);
+  }
+}

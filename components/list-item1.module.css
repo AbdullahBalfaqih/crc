@@ -1,0 +1,109 @@
+.link,
+.listItem {
+  border-radius: var(--br-8);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.listItem {
+  width: var(--width-289);
+  background: var(--gradient-8);
+  overflow: hidden;
+  flex-shrink: 0;
+  position: relative;
+  isolation: isolate;
+  text-align: left;
+  font-size: var(--fs-15);
+  color: var(--color-whitesmoke-100);
+  font-family: var(--font-inter_f367f3);
+}
+.link {
+  align-self: stretch;
+  height: var(--height-277_3);
+  padding: var(--padding-20);
+  box-sizing: border-box;
+  z-index: 0;
+}
+.imageStayInformed {
+  width: var(--width-48);
+  height: var(--height-48);
+  position: relative;
+  object-fit: cover;
+}
+.heading3 {
+  width: var(--width-249);
+  height: var(--height-74);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: var(--padding-56) var(--padding-0) var(--padding-0);
+  box-sizing: border-box;
+  font-size: var(--fs-18);
+}
+.stayInformed {
+  position: relative;
+  letter-spacing: var(--ls--0_36);
+  line-height: var(--lh-18);
+  font-weight: 600;
+}
+.paragraph {
+  align-self: stretch;
+  height: var(--height-98);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: var(--padding-8) var(--padding-0);
+  box-sizing: border-box;
+  color: var(--color-silver);
+}
+.getTheLatest {
+  width: var(--width-249);
+  position: relative;
+  letter-spacing: var(--ls--0_3);
+  line-height: var(--lh-20_6);
+  font-weight: 300;
+  display: inline-block;
+}
+.container {
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  gap: var(--gap-4);
+  color: var(--color-gainsboro-200);
+}
+.followUsOn,
+.text {
+  height: var(--height-15);
+}
+.text {
+  width: 100.5px;
+  display: flex;
+  align-items: flex-start;
+  padding: var(--padding-0) var(--padding-0) var(--padding-1) var(--padding-0);
+  box-sizing: border-box;
+}
+.followUsOn {
+  margin-top: -1px;
+  width: 103px;
+  position: relative;
+  letter-spacing: var(--ls--0_3);
+  line-height: var(--lh-15);
+  font-weight: 600;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.icon {
+  height: var(--height-18);
+  width: var(--width-12);
+  position: relative;
+}
+.imageStayInformed2 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  margin: 0 !important;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+  z-index: 1;
+}

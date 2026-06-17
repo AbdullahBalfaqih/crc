@@ -1,0 +1,115 @@
+.article {
+  height: var(--height-328);
+  width: var(--width-340);
+  border-radius: var(--br-18);
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 100%;
+  text-align: left;
+  font-size: var(--fs-20);
+  color: var(--color-whitesmoke-100);
+  font-family: var(--font-inter_f367f3);
+}
+.link,
+.text {
+  align-self: stretch;
+  display: flex;
+}
+.link {
+  height: var(--height-328);
+  border-radius: var(--br-18);
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: var(--padding-24);
+  box-sizing: border-box;
+  gap: var(--gap-0);
+}
+.text {
+  align-items: center;
+  gap: var(--gap-6);
+}
+.imageIcon {
+  height: var(--height-24);
+  width: var(--width-24);
+  object-fit: cover;
+}
+.imageIcon,
+.imageIcon2,
+.k {
+  position: relative;
+}
+.k {
+  letter-spacing: var(--ls--0_8);
+  line-height: var(--lh-20);
+  font-weight: 500;
+}
+.imageIcon2 {
+  width: var(--width-120);
+  align-self: center;
+  height: var(--height-120);
+  object-fit: cover;
+}
+.container {
+  align-self: stretch;
+  flex-direction: column;
+  gap: var(--gap-8);
+  font-size: var(--fs-16);
+}
+.container,
+.heading3,
+.text2 {
+  display: flex;
+  align-items: flex-start;
+}
+.heading3 {
+  align-self: stretch;
+  gap: var(--gap-4);
+}
+.text2 {
+  height: var(--height-16);
+  width: 161.7px;
+  padding: var(--padding-0) var(--padding-0) var(--padding-1);
+  box-sizing: border-box;
+}
+.reactNativeFirebase {
+  margin-top: -1px;
+  height: var(--height-16);
+  width: 161px;
+  position: relative;
+  letter-spacing: var(--ls--0_32);
+  line-height: var(--lh-16);
+  font-weight: 600;
+  display: inline-block;
+}
+.icon {
+  height: var(--height-18);
+  width: var(--width-12);
+  position: relative;
+}
+.paragraph {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: var(--max-w-250);
+  font-size: var(--fs-15);
+  color: var(--color-silver);
+}
+.addFirebaseFeatures {
+  width: var(--width-250);
+  position: relative;
+  letter-spacing: var(--ls--0_3);
+  line-height: var(--lh-20_6);
+  font-weight: 300;
+  display: inline-block;
+}
+@media screen and (max-width: 450px) {
+  .k {
+    font-size: var(--fs-16);
+    line-height: var(--lh-16);
+  }
+}

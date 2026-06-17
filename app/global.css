@@ -1,0 +1,306 @@
+@import url("https://fonts.googleapis.com/css2?family=__Inter_f367f3:ital,wght@0,300;0,400;0,500;0,600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=__esbuild_b38aaf:ital,wght@0,500&display=swap");
+
+body {
+  margin: 0;
+  line-height: normal;
+}
+:root {
+  /* Common Style Variables */
+
+  /* Color */
+  --color-darkgray: #abaebb;
+  --color-darkslategray: #464853;
+  --color-dimgray: #5e616e;
+  --color-gainsboro-100: #e5e5e6;
+  --color-gainsboro-200: #e3e4e9;
+  --color-gray-100: #16171d;
+  --color-gray-200: #121317;
+  --color-gray-300: #0c0d10;
+  --color-gray-400: #040406;
+  --color-gray-500: rgba(255, 255, 255, 0);
+  --color-lightslategray: #9194a1;
+  --color-peru: #e69135;
+  --color-silver: #c7c9d1;
+  --color-slategray: #777a88;
+  --color-whitesmoke-100: #eeeff1;
+  --color-whitesmoke-200: rgba(238, 239, 241, 0.3);
+
+  /* Gap */
+  --gap-0: 0px;
+  --gap-1: 1px;
+  --gap-4: 4px;
+  --gap-6: 6px;
+  --gap-8: 8px;
+  --gap-10: 10px;
+  --gap-12: 12px;
+  --gap-14: 14px;
+  --gap-16: 16px;
+  --gap-18: 18px;
+  --gap-19: 19px;
+  --gap-20: 20px;
+  --gap-24: 24px;
+  --gap-28: 28px;
+  --gap-30: 30px;
+  --gap-32: 32px;
+  --gap-40: 40px;
+  --gap-60: 60px;
+  --gap-80: 80px;
+
+  /* Padding */
+  --padding-0: 0px;
+  --padding-1: 1px;
+  --padding-2: 2px;
+  --padding-4: 4px;
+  --padding-6: 6px;
+  --padding-8: 8px;
+  --padding-10: 10px;
+  --padding-12: 12px;
+  --padding-14: 14px;
+  --padding-15: 15px;
+  --padding-16: 16px;
+  --padding-18: 18px;
+  --padding-20: 20px;
+  --padding-24: 24px;
+  --padding-28: 28px;
+  --padding-32: 32px;
+  --padding-36: 36px;
+  --padding-40: 40px;
+  --padding-56: 56px;
+  --padding-71: 71px;
+  --padding-79: 79px;
+  --padding-111: 111px;
+  --padding-140: 140px;
+  --padding-143: 143px;
+  --padding-159: 159px;
+  --padding-223: 223px;
+  --padding-287: 287px;
+  --padding-0_5: 0.5px;
+  --padding-2_5: 2.5px;
+  --padding-3_5: 3.5px;
+  --padding-7_2: 7.2px;
+  --padding-7_3: 7.3px;
+
+  /* BorderRadius */
+  --br-8: 8px;
+  --br-18: 18px;
+  --br-9999: 9999px;
+
+  /* Font */
+  --font-esbuild_b38aaf: __esbuild_b38aaf, Arial, sans-serif;
+  --font-inter_f367f3: __Inter_f367f3, Arial, sans-serif;
+
+  /* FontSize */
+  --fs-15: 15px;
+  --fs-16: 16px;
+  --fs-18: 18px;
+  --fs-19: 19px;
+  --fs-20: 20px;
+  --fs-24: 24px;
+  --fs-26: 26px;
+  --fs-29: 29px;
+  --fs-32: 32px;
+  --fs-38: 38px;
+  --fs-48: 48px;
+  --fs-64: 64px;
+
+  /* Shadows */
+  --shadow-drop: 0px 2px 2px rgba(0, 0, 0, 0.74);
+  --shadow-drop-1: 0px 3px 7.2px rgba(10, 10, 10, 0.8);
+
+  /* Gradients */
+  --gradient-1: linear-gradient(180deg, #fcc171, #c17c56 50%, #362821);
+  --gradient-2: radial-gradient(
+    48.05% 68.35% at 50% 50%,
+    #fff 40.73%,
+    #fdf0bd 59.8%,
+    rgba(244, 131, 93, 0.7) 66.86%,
+    rgba(103, 47, 29, 0.5) 80.35%,
+    rgba(12, 12, 18, 0) 95.77%
+  );
+  --gradient-3:
+    radial-gradient(
+      53.62% 30% at 48.95% 0%,
+      #f1a274,
+      rgba(213, 147, 108, 0.3) 37.7%,
+      rgba(38, 26, 21, 0) 89.47%
+    ),
+    radial-gradient(
+      66.41% 60.21% at 47.91% -7.5%,
+      rgba(240, 136, 88, 0.4),
+      rgba(199, 96, 48, 0.32) 40.4%,
+      rgba(75, 57, 48, 0.05) 79.27%,
+      rgba(51, 50, 50, 0)
+    );
+  --gradient-4: linear-gradient(180deg, #fff 33.33%, #e4d0b1);
+  --gradient-5: linear-gradient(180deg, var(--color-gray-400) 80%, #18181a);
+  --gradient-6: radial-gradient(
+    89.47% 51.04% at 44.27% 50%,
+    #e2e3e9,
+    #d4d6de 52.73%,
+    #3d3f4c
+  );
+  --gradient-7: radial-gradient(
+    94.06% 72.46% at 56.58% 32.97%,
+    var(--color-whitesmoke-100),
+    rgba(238, 239, 241, 0.78) 61.59%,
+    rgba(238, 239, 241, 0.2)
+  );
+  --gradient-8:
+    radial-gradient(
+      148.09% 49.56% at 12.11% 113.82%,
+      #414555,
+      rgba(55, 59, 74, 0.47) 30.69%,
+      rgba(43, 49, 72, 0.21) 58.5%,
+      rgba(0, 0, 0, 0) 98.35%
+    ),
+    radial-gradient(
+      150.05% 95.84% at 70.24% -9.09%,
+      #414555,
+      rgba(55, 59, 74, 0.47) 23%,
+      rgba(44, 50, 72, 0.24) 48.93%,
+      rgba(0, 0, 0, 0) 82.42%
+    ),
+    linear-gradient(var(--color-gray-200), var(--color-gray-200));
+  --gradient-9:
+    radial-gradient(
+      148.09% 49.56% at 12.11% 113.82%,
+      #9b7f78,
+      rgba(99, 76, 71, 0.36) 30.69%,
+      rgba(102, 69, 62, 0.15) 58.5%,
+      rgba(0, 0, 0, 0) 98.35%
+    ),
+    linear-gradient(var(--color-gray-200), var(--color-gray-200));
+  --gradient-10:
+    radial-gradient(
+      165.39% 55.38% at 11.42% 119.64%,
+      #9896ce,
+      rgba(103, 106, 161, 0.36) 30.69%,
+      rgba(64, 66, 119, 0.15) 58.5%,
+      rgba(0, 0, 0, 0) 98.35%
+    ),
+    linear-gradient(var(--color-gray-200), var(--color-gray-200));
+  --gradient-11:
+    radial-gradient(
+      165.39% 55.38% at 11.42% 119.64%,
+      #489698,
+      rgba(66, 128, 123, 0.36) 27.54%,
+      rgba(54, 140, 126, 0.15) 47.86%,
+      rgba(0, 0, 0, 0) 98.35%
+    ),
+    linear-gradient(var(--color-gray-200), var(--color-gray-200));
+  --gradient-12: linear-gradient(180deg, #6d6d7f, #292c3d 50%, #17181c);
+  --gradient-13: radial-gradient(
+    195.27% 60.29% at 50% 60.29%,
+    rgba(6, 6, 9, 0),
+    #25252d
+  );
+
+  /* WidthHeights */
+  --height-2: 2px;
+  --height-14: 14px;
+  --height-15: 15px;
+  --height-16: 16px;
+  --height-18: 18px;
+  --height-20: 20px;
+  --height-22: 22px;
+  --height-23: 23px;
+  --height-24: 24px;
+  --height-35: 35px;
+  --height-40: 40px;
+  --height-43: 43px;
+  --height-44: 44px;
+  --height-48: 48px;
+  --height-50: 50px;
+  --height-52: 52px;
+  --height-64: 64px;
+  --height-66: 66px;
+  --height-74: 74px;
+  --height-96: 96px;
+  --height-98: 98px;
+  --height-120: 120px;
+  --height-144: 144px;
+  --height-288: 288px;
+  --height-328: 328px;
+  --height-356: 356px;
+  --height-398: 398px;
+  --height-158_5: 158.5px;
+  --height-22_5: 22.5px;
+  --height-24_8: 24.8px;
+  --height-25_5: 25.5px;
+  --height-277_3: 277.3px;
+  --height-32_5: 32.5px;
+  --height-36_5: 36.5px;
+  --height-49_5: 49.5px;
+  --max-w-132: 132px;
+  --max-w-176: 176px;
+  --max-w-250: 250px;
+  --max-w-352: 352px;
+  --max-w-500: 500px;
+  --max-w-1088: 1088px;
+  --max-w-1280: 1280px;
+  --max-w-1918: 1918px;
+  --min-w-108: 108px;
+  --width-12: 12px;
+  --width-14: 14px;
+  --width-20: 20px;
+  --width-24: 24px;
+  --width-32: 32px;
+  --width-48: 48px;
+  --width-78: 78px;
+  --width-120: 120px;
+  --width-132: 132px;
+  --width-249: 249px;
+  --width-250: 250px;
+  --width-289: 289px;
+  --width-340: 340px;
+  --width-352: 352px;
+  --width-356: 356px;
+  --width-358: 358px;
+  --width-500: 500px;
+  --width-512: 512px;
+  --width-544: 544px;
+  --width-590: 590px;
+  --width-688: 688px;
+  --width-1088: 1088px;
+  --width-1280: 1280px;
+  --width-1918: 1918px;
+  --width-185_3: 185.3px;
+  --width-243_2: 243.2px;
+
+  /* LineHeights */
+  --lh-15: 15px;
+  --lh-16: 16px;
+  --lh-18: 18px;
+  --lh-20: 20px;
+  --lh-22: 22px;
+  --lh-26: 26px;
+  --lh-28: 28px;
+  --lh-29: 29px;
+  --lh-36: 36px;
+  --lh-38: 38px;
+  --lh-48: 48px;
+  --lh-64: 64px;
+  --lh-20_6: 20.6px;
+  --lh-22_5: 22.5px;
+  --lh-24_8: 24.8px;
+  --lh-27_5: 27.5px;
+
+  /* LetterSpacings */
+  --ls--0_3: -0.3px;
+  --ls--0_32: -0.32px;
+  --ls--0_36: -0.36px;
+  --ls--0_8: -0.8px;
+  --ls--1_28: -1.28px;
+  --ls--1_92: -1.92px;
+
+  --left-0: 0px;
+  --left-15: 15px;
+  --left-32: 32px;
+  --left--1: -1px;
+  --top-0: 0px;
+  --top-356: 356px;
+  --top--1: -1px;
+  --top--13: -13px;
+  --top--16: -16px;
+}

@@ -1,0 +1,96 @@
+.listItem {
+  height: var(--height-158_5);
+  width: var(--width-352);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 100%;
+  text-align: left;
+  font-size: var(--fs-18);
+  color: var(--color-whitesmoke-100);
+  font-family: var(--font-inter_f367f3);
+}
+.container {
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  gap: var(--gap-10);
+}
+.imageIcon {
+  height: var(--height-24);
+  width: var(--width-24);
+  position: relative;
+  object-fit: cover;
+}
+.heading3 {
+  height: var(--height-22_5);
+  width: 150.3px;
+  display: flex;
+  align-items: flex-start;
+  padding: var(--padding-0) var(--padding-0) var(--padding-0);
+  box-sizing: border-box;
+}
+.sdkDevelopment {
+  height: var(--height-23);
+  width: 144px;
+  position: relative;
+  letter-spacing: var(--ls--0_36);
+  line-height: var(--lh-22_5);
+  font-weight: 500;
+  display: inline-block;
+}
+.paragraph {
+  width: var(--width-352);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: var(--padding-10) var(--padding-0) var(--padding-0);
+  box-sizing: border-box;
+  max-width: var(--max-w-352);
+  font-size: var(--fs-16);
+  color: var(--color-darkgray);
+}
+.empowerDevelopersWith {
+  width: var(--width-352);
+  position: relative;
+  letter-spacing: var(--ls--0_32);
+  line-height: var(--lh-22);
+  font-weight: 300;
+  display: inline-block;
+}
+.inlineContent {
+  align-self: stretch;
+  height: var(--height-36_5);
+  display: flex;
+  align-items: flex-start;
+  padding: var(--padding-16) var(--padding-0) var(--padding-2_5);
+  box-sizing: border-box;
+  font-size: var(--fs-15);
+  color: var(--color-gainsboro-200);
+}
+.link {
+  display: flex;
+  align-items: center;
+}
+.learnMore {
+  position: relative;
+  letter-spacing: var(--ls--0_3);
+  line-height: var(--lh-15);
+  font-weight: 600;
+}
+.iconMargin {
+  display: flex;
+  align-items: flex-start;
+  padding: var(--padding-0) var(--padding-0) var(--padding-0) var(--padding-4);
+}
+.div,
+.icon {
+  position: relative;
+}
+.icon {
+  height: var(--height-18);
+  width: 100%;
+}
+.div {
+  display: none;
+}
